@@ -1,0 +1,88 @@
+# Marco's Instagram Bot Configuration
+# Finishes, Facades & AI (High-Rise Residential / Gulf Climate)
+
+account:
+  username: "marcomagdy392"
+
+browser:
+  # "cdp" attaches to your running Chrome/Edge browser started with --remote-debugging-port=9222.
+  # The bot opens ONE new tab for Instagram and closes only that tab when finished,
+  # leaving all other tabs/sessions (e.g. Marina's sessions or LinkedIn) untouched.
+  # Set mode to "persistent" if you prefer a dedicated Playwright browser profile folder.
+  mode: "cdp"
+  cdp_url: "http://127.0.0.1:9222"
+  user_data_dir: "./browser_profile"
+  channel: "chrome" # "chrome" or "msedge" (only used in persistent mode)
+  headless: false
+  page_timeout_ms: 25000
+
+schedule:
+  timezone: "Asia/Dubai"
+  run_time: "10:00"
+  # 0=Mon .. 6=Sun (Every day including weekends as requested)
+  days_of_week: [0, 1, 2, 3, 4, 5, 6]
+
+limits:
+  searches_per_session: 4
+  max_posts_opened: 8
+  min_posts_saved: 3
+  max_posts_saved: 5
+  max_not_interested: 5
+  max_follows_per_day: 5
+  max_likes_per_day: 5
+  # Human-paced delays (in seconds)
+  delay_between_actions_min: 3.0
+  delay_between_actions_max: 7.5
+  delay_between_follows_min: 10.0
+  delay_between_follows_max: 22.0
+  watch_post_min: 5.0
+  watch_post_max: 12.0
+
+safety:
+  # Marco explicitly approved liking relevant posts & following new pages matching his criteria.
+  # Still never comment, DM, post, or unfollow without explicit approval.
+  allow_like: true
+  follow_new_relevant_pages: true
+  allow_comment: false
+  allow_dm: false
+  allow_post: false
+  allow_unfollow: false
+  stop_on_warning: true
+  verify_first_follow_with_reload: true
+
+paths:
+  state_file: "data/state.json"
+  reports_dir: "reports"
+
+# Search query pool: the bot picks `searches_per_session` varied queries each day
+# across finishes, facades, construction AI, and general useful AI.
+search_queries:
+  finishes:
+    - "architectural finishes dubai"
+    - "sintered stone interior finishes"
+    - "microcement microtopping luxury tower"
+    - "acoustic wall panels modern architecture"
+    - "high rise residential interior finishes"
+    - "terrazzo natural stone cladding interior"
+    - "innovative ceiling systems commercial residential"
+    - "seamless mineral coatings architecture"
+  facades:
+    - "unitized curtain wall facade dubai"
+    - "ventilated facade cladding system"
+    - "grc facade architecture high rise"
+    - "aluminum extrusion facade glazing uae"
+    - "sintered stone ventilated facade"
+    - "high rise tower facade engineering"
+    - "heat resistant facade coatings gulf climate"
+    - "perforated metal cladding architecture"
+  construction_ai:
+    - "ai for construction project management"
+    - "construction progress tracking ai 360"
+    - "bim ai architecture facade design"
+    - "ai scheduling pmo construction"
+    - "site capture ai construction tech"
+  general_ai:
+    - "practical ai workflow automation"
+    - "ai engineering productivity tools"
+    - "ai agents document analysis"
+    - "useful ai tools project managers"

@@ -1,0 +1,207 @@
+{
+  "account": "marcomagdy392",
+  "paused_reason": null,
+  "paused_at": null,
+  "followed": [
+    "emirates.glass"
+  ],
+  "follow_queue": [
+    {
+      "username": "emiratesextrusion",
+      "source": "approved_list",
+      "note": "Tried on 25 December 2026, follow didn't stay — retry first"
+    },
+    {
+      "username": "desertboard",
+      "source": "approved_list",
+      "note": "Approved by Marco"
+    },
+    {
+      "username": "sayedabdelrazeknasr",
+      "source": "approved_list",
+      "note": "Approved by Marco"
+    },
+    {
+      "username": "kanzrenovations",
+      "source": "approved_list",
+      "note": "Approved by Marco"
+    },
+    {
+      "username": "icladfacades",
+      "source": "approved_list",
+      "note": "Approved by Marco"
+    },
+    {
+      "username": "naji_muneer",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "ifieldsmarttechnologies_",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "airiloci",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "expomarmolesisan",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "bateigstone",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "csfg.llc",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "engineeringexplained.co",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "intercomfacades",
+      "source": "saved_post_2026-12-25",
+      "note": "From saved post"
+    },
+    {
+      "username": "kleidcoar",
+      "source": "saved_post_2026-12-25",
+      "note": "May already be followed, check first"
+    }
+  ],
+  "ignored_accounts": [
+    "imperium.uae",
+    "albaddad",
+    "dubaidesignweek",
+    "alucopanelmiddleeastllc"
+  ],
+  "saved_posts": [
+    {
+      "shortcode": "DhNaJ5wnVm_",
+      "url": "https://www.instagram.com/p/DhNaJ5wnVm_/",
+      "author": "kleidcoar",
+      "category": "facades",
+      "title": "KLEIDCO USG 80 unitized curtain wall",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "UAE supplier not confirmed; DCD approval not confirmed"
+    },
+    {
+      "shortcode": "DhBFergk7Mz",
+      "url": "https://www.instagram.com/p/DhBFergk7Mz/",
+      "author": "",
+      "category": "facades",
+      "title": "Tempio ventilated facade tile, Dubai Hills project",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "European assessment A1 for FK/FS only with non-combustible insulation behind; DCD approval not confirmed"
+    },
+    {
+      "shortcode": "DfR-n0xik70",
+      "url": "https://www.instagram.com/p/DfR-n0xik70/",
+      "author": "icladfacades",
+      "category": "facades",
+      "title": "iCLAD Traventino sintered stone",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "6 mm, ~12.6 kg/m2, A2-s1,d0 per EPD; DCD approval not confirmed"
+    },
+    {
+      "shortcode": "DY41XK5lv7W",
+      "url": "https://www.instagram.com/p/DY41XK5lv7W/",
+      "author": "intercomfacades",
+      "category": "facades",
+      "title": "Intercom curved unitized facade, University of Texas",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "~2,300 units (from post only)"
+    },
+    {
+      "shortcode": "DeiogknCFIQ",
+      "url": "https://www.instagram.com/p/DeiogknCFIQ/",
+      "author": "kanzrenovations",
+      "category": "facades",
+      "title": "Marquis Elegance cladding, Arjan, by KANZ",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Material and performance not verified"
+    },
+    {
+      "shortcode": "DeSLUe0gXw_",
+      "url": "https://www.instagram.com/p/DeSLUe0gXw_/",
+      "author": "csfg.llc",
+      "category": "facades",
+      "title": "GRC facade by csfg.llc",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Saved, not sent as top find"
+    },
+    {
+      "shortcode": "DYgELxYAUOu",
+      "url": "https://www.instagram.com/p/DYgELxYAUOu/",
+      "author": "engineeringexplained.co",
+      "category": "facades",
+      "title": "Unitized curtain wall design by engineeringexplained.co",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Saved, not sent as top find"
+    },
+    {
+      "shortcode": "Dax0zEgCCZt",
+      "url": "https://www.instagram.com/p/Dax0zEgCCZt/",
+      "author": "expomarmolesisan",
+      "category": "facades",
+      "title": "Nacar Cream marble ventilated facade",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Details from post only"
+    },
+    {
+      "shortcode": "DgZ--pdiE-b",
+      "url": "https://www.instagram.com/p/DgZ--pdiE-b/",
+      "author": "bateigstone",
+      "category": "facades",
+      "title": "Bateig natural stone facade",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Details from post only"
+    },
+    {
+      "shortcode": "DhAlGKsyP89",
+      "url": "https://www.instagram.com/p/DhAlGKsyP89/",
+      "author": "icladfacades",
+      "category": "facades",
+      "title": "iCLAD visible clip fixing",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Details from post only"
+    },
+    {
+      "shortcode": "Dcv4acfiNIZ",
+      "url": "https://www.instagram.com/p/Dcv4acfiNIZ/",
+      "author": "naji_muneer",
+      "category": "construction_ai",
+      "title": "OpenSpace site capture",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "360 site walks, BIM vs as-built, progress by floor/trade (from post only)"
+    },
+    {
+      "shortcode": "DYipJiZFwHh",
+      "url": "https://www.instagram.com/p/DYipJiZFwHh/",
+      "author": "ifieldsmarttechnologies_",
+      "category": "construction_ai",
+      "title": "iFieldSmart AI platform",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Progress tracking, automated daily reports and closeout (from post only)"
+    },
+    {
+      "shortcode": "Df6OgLvnbj2",
+      "url": "https://www.instagram.com/p/Df6OgLvnbj2/",
+      "author": "airiloci",
+      "category": "construction_ai",
+      "title": "AIRI lab facade design agent",
+      "saved_at": "2026-12-25T18:11:00+04:00",
+      "notes": "Facade image to exploded view, concept studies only (from post only)"
+    }
+  ],
+  "recent_searches": [],
+  "sessions": []
+}
