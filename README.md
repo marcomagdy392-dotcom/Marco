@@ -2,7 +2,7 @@
 
 A human-paced Python + Playwright bot that steers `@marcomagdy392`'s Instagram feed, Explore, and Reels toward **new finishes, facade systems (high-rise residential / Gulf climate), construction AI, and practical general AI**, while logging a short, phone-friendly daily summary of finds and follows.
 
-## What It Does Each Day (Mon–Sun, 10:00 AM Dubai Time)
+## What It Does Each Night (Mon–Sun, 10:00 PM Dubai Time)
 
 1. **Attaches safely to your existing Chrome/Edge browser** via CDP (`http://127.0.0.1:9222`), opens **one dedicated tab** for Instagram, and closes only that tab when finished — leaving all other tabs/sessions (e.g. Marina's sessions or LinkedIn) untouched.
 2. **Checks sign-in** for `@marcomagdy392`. If signed out, it alerts you and stops immediately without changing anything.
@@ -70,7 +70,7 @@ python -m bot run --dry-run
 python -m bot run
 ```
 
-## Scheduling Daily Runs (10:00 AM Dubai Time, Every Day)
+## Scheduling Nightly Runs (10:00 PM Dubai Time, Every Day on WiFi)
 
 - **Built-in scheduler (cross-platform):**
   ```bash
@@ -82,7 +82,7 @@ python -m bot run
   ```
 - **macOS / Linux (`crontab -e`):**
   ```cron
-  0 10 * * * cd /path/to/Marco && TZ=Asia/Dubai .venv/bin/python -m bot run >> bot.log 2>&1
+  0 22 * * * cd /path/to/Marco && TZ=Asia/Dubai .venv/bin/python -m bot run >> bot.log 2>&1
   ```
 
 ## Useful Commands
@@ -94,7 +94,7 @@ python -m bot run
 | `python -m bot run --dry-run` | Preview what the bot would do without clicking Follow/Save/Like |
 | `python -m bot add-follow <handle>` | Add an approved Instagram page to the follow queue |
 | `python -m bot resume` | Clear a safety pause after resolving an Instagram warning/check |
-| `python -m bot schedule` | Keep running and execute daily at 10:00 AM Dubai time (Mon–Sun) |
+| `python -m bot schedule` | Keep running and execute nightly at 10:00 PM Dubai time (Mon–Sun) |
 
 ## Configuration
 

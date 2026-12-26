@@ -168,7 +168,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_add.add_argument("--note", default="Approved by Marco", help="Optional note")
     p_add.set_defaults(func=_cmd_add_follow)
 
-    p_sched = sub.add_parser("schedule", help="Run continuously and trigger daily at 10:00 AM Dubai time")
+    p_sched = sub.add_parser("schedule", help="Run continuously and trigger nightly at 10:00 PM Dubai time")
     p_sched.add_argument("--dry-run", action="store_true", help="Run scheduled sessions in dry-run mode")
     p_sched.set_defaults(func=_cmd_schedule)
 

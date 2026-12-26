@@ -18,7 +18,7 @@ browser:
 
 schedule:
   timezone: "Asia/Dubai"
-  run_time: "10:00"
+  run_time: "22:00" # 10:00 PM Dubai time (at night on WiFi)
   # 0=Mon .. 6=Sun (Every day including weekends as requested)
   days_of_week: [0, 1, 2, 3, 4, 5, 6]
 

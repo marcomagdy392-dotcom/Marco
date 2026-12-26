@@ -26,7 +26,7 @@ def test_load_repo_config() -> None:
     assert cfg.account.username == "marcomagdy392"
     assert cfg.browser.mode == "cdp"
     assert cfg.schedule.timezone == "Asia/Dubai"
-    assert cfg.schedule.run_time == "10:00"
+    assert cfg.schedule.run_time == "22:00"
     assert cfg.schedule.days_of_week == [0, 1, 2, 3, 4, 5, 6]
     assert cfg.safety.allow_like is True
     assert cfg.safety.follow_new_relevant_pages is True

@@ -1,9 +1,9 @@
-# Register a Windows Scheduled Task to run Marco's Instagram bot every day at 10:00 AM (local time)
+# Register a Windows Scheduled Task to run Marco's Instagram bot every night at 10:00 PM (local time, on WiFi)
 # Run this script from PowerShell in the repository folder.
 
 param(
     [string]$TaskName = "MarcoInstagramBotDaily",
-    [string]$RunTime = "10:00"
+    [string]$RunTime = "22:00"
 )
 
 $RepoDir = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
